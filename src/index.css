@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#020617;
+  color:#F8FAFC;
+  font-family:Inter, sans-serif;
+  overflow-x:hidden;
+}
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#3B82F6;
+  border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+  background:#020617;
+}
+
+::selection{
+  background:#3B82F6;
+  color:white;
+}
